@@ -1,0 +1,194 @@
+________________________________________
+🎨 UI/UX DESIGN DOCUMENT
+Product: AI Cartoon Video Generator
+________________________________________
+1. 🧠 Design Philosophy
+Core Principles
+•	Minimal cognitive load
+•	AI-first interaction (input → output)
+•	Visual storytelling
+•	Delightful animations
+•	Dark + modern SaaS aesthetic
+________________________________________
+2. 🧩 Overall Layout Structure
+🔲 Main Layout (Inspired by your references)
+--------------------------------------------------
+| Sidebar |        Main Workspace                |
+|         |--------------------------------------|
+|         | Input Panel (Top)                    |
+|         |--------------------------------------|
+|         | Canvas / Video Preview (Center)      |
+|         |--------------------------------------|
+|         | Timeline / Scenes (Bottom)           |
+--------------------------------------------------
+________________________________________
+3. 📌 Page-Level Design
+________________________________________
+🏠 3.1 Home / Dashboard
+Layout
+•	Left: Sidebar navigation
+•	Right: Main content
+Sections:
+1.	Header
+o	App logo
+o	User profile
+o	Logout button
+2.	Quick Actions
+o	“Create New Video”
+o	“My Videos”
+3.	Saved Videos Grid
+o	Card-based layout
+o	Hover preview animation
+________________________________________
+✍️ 3.2 Editor Page (Main Feature)
+🔥 This is the MOST important screen
+________________________________________
+🧱 Top Section: Input Panel
+•	Large text input box
+•	Placeholder:
+“Type your story... AI will turn it into a cartoon movie”
+Controls:
+•	Language selector
+•	Emotion preview badge
+•	Generate button (primary CTA)
+________________________________________
+🎬 Center Section: Preview Area
+•	Canvas / video output
+•	Rounded container (glass effect)
+•	Subtle shadow + blur
+Features:
+•	Live animation
+•	Character rendering
+•	Emotion display
+________________________________________
+🎞️ Bottom Section: Scene Timeline
+Inspired by video editors:
+•	Horizontal scroll
+•	Scene cards:
+o	Scene number
+o	Emotion icon
+o	Text preview
+________________________________________
+🎭 3.3 Character Panel (Future-ready)
+Optional right-side panel:
+•	Avatar selection
+•	Expression presets
+•	Animation styles
+________________________________________
+📁 3.4 Video Library Page
+Grid Layout
+•	Video thumbnails
+•	Play button overlay
+•	Download button
+•	Delete option
+________________________________________
+4. 🎨 Visual Design System
+________________________________________
+🌈 Color Palette
+Primary
+•	Blue: #4A90E2
+•	Purple: #7B61FF
+Background
+•	Dark: #0F172A
+•	Card: #1E293B
+Accent (Emotion-based)
+•	Happy: Green #22C55E
+•	Sad: Blue #3B82F6
+•	Angry: Red #EF4444
+________________________________________
+🔤 Typography
+•	Headings: Bold, large (32–40px)
+•	Body: Clean sans-serif
+•	Buttons: Medium weight
+________________________________________
+🧊 UI Style
+From your references:
+•	Glassmorphism (blur + transparency)
+•	Rounded corners (16px–24px)
+•	Soft shadows
+•	Gradient highlights
+________________________________________
+5. 🎞️ Animations & Interactions
+________________________________________
+Micro Interactions
+•	Button hover → scale + glow
+•	Scene cards → slide-in
+•	Video preview → fade-in
+________________________________________
+AI Feedback Animations
+•	“Generating…” shimmer
+•	Typing animation
+•	Canvas loading pulse
+________________________________________
+Character Animation
+•	Smooth transitions between emotions
+•	Subtle idle movement (breathing effect)
+________________________________________
+6. 🧭 Navigation System
+________________________________________
+Sidebar Menu
+•	🏠 Dashboard
+•	🎬 Create Video
+•	📁 My Videos
+•	⚙️ Settings
+________________________________________
+Mobile Adaptation
+•	Sidebar → collapsible drawer
+•	Stack layout vertically
+________________________________________
+7. 🧪 UX Flow
+________________________________________
+🎯 Primary Flow
+User enters text
+   ↓
+Clicks Generate
+   ↓
+Sees scenes generated
+   ↓
+Preview animation plays
+   ↓
+Downloads or saves video
+________________________________________
+💡 UX Enhancements
+•	Auto-scroll to preview
+•	Highlight current scene
+•	Show emotion badge dynamically
+________________________________________
+8. 📊 Component Breakdown
+________________________________________
+Core Components
+•	Text Input Panel
+•	Canvas Viewer
+•	Scene Timeline
+•	Video Card
+•	Navbar / Sidebar
+•	Emotion Badge
+________________________________________
+9. ⚡ Performance Considerations
+•	Lazy load videos
+•	Optimize canvas rendering
+•	Limit re-renders
+________________________________________
+10. 🚀 Future UI Enhancements
+________________________________________
+Advanced Editor
+•	Drag & drop scenes
+•	Timeline editing
+•	Voice waveform display
+________________________________________
+AI Suggestions Panel
+•	“Improve story”
+•	“Add emotion”
+•	“Make it cinematic”
+________________________________________
+Multi-Character UI
+•	Dialogue bubbles
+•	Character switching
+________________________________________
+11. 🏁 Final Design Summary
+Your UI should feel like a mix of:
+•	🎬 Video editor (timeline + preview)
+•	🤖 AI tool (simple input → powerful output)
+•	📱 Modern SaaS dashboard (clean + fast)
+________________________________________
+

@@ -1,0 +1,184 @@
+1. 🎯 Objective
+Build a web-based platform that converts user input text into animated cartoon videos and images with:
+•	Emotion-aware characters 
+•	Voice narration 
+•	Scene-based storytelling 
+•	Multi-language support 
+•	Video export and storage 
+________________________________________
+2. 👤 Target Users
+Primary Users
+•	Students (projects, presentations) 
+•	Content creators (YouTube, reels) 
+•	Social media users 
+•	Beginners exploring AI tools 
+Secondary Users
+•	Educators (explanations via animation) 
+•	Marketers (quick storytelling ads) 
+________________________________________
+3. 🚀 Core Features
+3.1 Text-to-Video Generation
+•	Input: Unlimited text 
+•	Output: Animated video 
+3.2 text to image generation
+•	Input:unlimited text
+•	Output: animated image
+Functional Requirements:
+•	No word limit 
+•	Real-time processing 
+•	Smooth UI interaction 
+________________________________________
+3.2 Emotion Detection Engine
+•	Detect emotion from text: 
+o	Happy 
+o	Sad 
+o	Angry 
+o	Neutral 
+Behavior:
+•	Maps emotion → animation style 
+•	Maps emotion → voice tone 
+________________________________________
+3.3 Cartoon Character Engine
+•	Animated character (Canvas-based) 
+Features:
+•	Face + body rendering 
+•	Expressions: 
+o	Eyes 
+o	Eyebrows 
+o	Mouth 
+•	Lip-sync simulation 
+________________________________________
+3.4 Voice Generation (TTS)
+•	Convert text → speech 
+Requirements:
+•	Multi-language support 
+•	Emotion-based voice variation: 
+o	Pitch 
+o	Speed 
+________________________________________
+3.5 Story Mode (Scene Generator)
+•	Text → multiple scenes 
+Logic:
+•	Split text into sentences 
+•	Each sentence = scene 
+Scene Components:
+•	Character animation 
+•	Emotion 
+•	Voice narration 
+________________________________________
+3.6 Video Generation & Export
+•	Convert animation → video 
+Requirements:
+•	Use MediaRecorder API 
+•	Export format: .webm 
+•	Auto-download option 
+________________________________________
+3.7 Dashboard System
+•	Display saved videos 
+Features:
+•	Video preview 
+•	Playback controls 
+•	Local storage (initial version) 
+________________________________________
+3.8 Authentication System
+•	User login/logout 
+Version 1:
+•	LocalStorage-based auth 
+Future:
+•	Firebase / Supabase authentication 
+________________________________________
+4. 🌍 Multi-Language Support
+Requirements:
+•	Support major global languages: 
+o	English, Hindi, Telugu, Tamil, etc. 
+•	Use browser TTS initially 
+•	Future: neural voice APIs 
+________________________________________
+5. 🆓 Free Usage Constraint
+Version 1:
+•	Fully free 
+•	No API dependency 
+•	Browser-based processing 
+Future:
+•	Optional premium features 
+________________________________________
+6. 🧠 System Architecture
+Frontend
+•	React.js 
+•	Canvas API (animation engine) 
+•	Framer Motion (UI animations) 
+Core Pipeline
+User Input Text
+   ↓
+Emotion Detection
+   ↓
+Scene Generator
+   ↓
+Character Animation Engine
+   ↓
+Text-to-Speech
+   ↓
+Canvas Rendering
+   ↓
+MediaRecorder
+   ↓
+Video Output
+________________________________________
+7. ⚙️ Technical Requirements
+Performance
+•	Smooth animation (30 FPS) 
+•	Low latency voice playback 
+Compatibility
+•	Chrome (primary) 
+•	Android browsers 
+•	Desktop support 
+Storage
+•	LocalStorage (MVP) 
+•	Cloud storage (future) 
+________________________________________
+8. 🎨 UI/UX Requirements
+•	Modern UI (card-based) 
+•	Responsive design 
+•	Minimal input friction 
+•	Real-time feedback 
+________________________________________
+9. 📦 Future Enhancements (Roadmap)
+Phase 2
+•	Real AI avatars (3D / SVG rigging) 
+•	Advanced lip-sync 
+•	Background scenes 
+Phase 3
+•	AI scene understanding 
+•	Multi-character interaction 
+•	Dialogue system 
+Phase 4
+•	Cloud backend 
+•	User accounts 
+•	Video sharing links 
+Phase 5 (Startup Level)
+•	Monetization 
+•	API access 
+•	Mobile app 
+________________________________________
+10. ⚠️ Constraints & Limitations
+•	Browser TTS quality is limited 
+•	Animation is basic (MVP) 
+•	No true AI video generation without backend 
+________________________________________
+11. 📊 Success Metrics
+•	Number of videos generated 
+•	User retention 
+•	Average session time 
+•	Video downloads 
+________________________________________
+12. 💡 Unique Selling Point (USP)
+“Convert any text into an animated cartoon video with emotions—instantly and for free.”
+________________________________________
+13. 🏁 Conclusion
+This product is an AI-powered storytelling platform that bridges:
+•	Text input 
+•	Emotion intelligence 
+•	Animation 
+•	Video generation 
+It starts as a frontend-only MVP and evolves into a full AI video generation system.
+
